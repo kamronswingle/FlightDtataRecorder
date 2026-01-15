@@ -1,0 +1,56 @@
+========================================
+    FLIGHT DATA RECORDER ANALYSIS
+========================================
+
+FLIGHT SUMMARY
+----------------------------------------
+Total Duration: 68 minutes
+Total Data Points: 4081
+Start Position: 33.9425°N, 118.408°W
+End Position: 39.7425°N, 124.476°W
+Distance: 459.474 nm
+
+FLIGHT PHASE BREAKDOWN
+----------------------------------------
+Ground: 0.0166667 minutes (0s - 1s)
+Takeoff: 0.95 minutes (2s - 59s)
+Unknown: 0 minutes (60s - 60s)
+Climb: 9.31667 minutes (61s - 620s)
+Unknown: 0.65 minutes (621s - 660s)
+Cruise: 39.9833 minutes (661s - 3060s)
+Descent: 14.9667 minutes (3061s - 3959s)
+Unknown: 0 minutes (3960s - 3960s)
+Landing: 1.91667 minutes (3961s - 4076s)
+Unknown: 0.05 minutes (4077s - 4080s)
+
+ANOMALY DETECTION
+----------------------------------------
+Total Anomalies Detected: 1
+  Critical: 0
+  High: 1
+  Medium: 0
+  Low: 0
+
+DETAILED ANOMALY LIST
+----------------------------------------
+[HIGH] @ 67.9167 min - Hard Landing: Vertical speed at touchdown: -1000.000000 fpm (threshold: -600 fpm)
+
+PERFORMANCE METRICS
+----------------------------------------
+Max Altitude: 32050 ft
+Max Ground Speed: 470 kts
+Average Fuel Flow: 4256.19 lbs/hr
+Total Fuel Used: 4824.86 lbs
+Fuel Efficiency: 10.5008 lbs/nm
+
+LANDING ANALYSIS
+----------------------------------------
+Touchdown Time: 68.00 minutes
+Touchdown Vertical Speed: -1000.00 fpm
+Touchdown Ground Speed: 130.00 kts
+Touchdown Position: 39.74°N, 124.48°W
+Landing Quality: Very Hard Landing (Safety Concern)
+
+========================================
+         END OF REPORT
+========================================

@@ -1,0 +1,105 @@
+{
+  "flight_info": {
+    "name": "Severe Turbulence Encounter",
+    "departure": "Chicago O'Hare",
+    "arrival": "Miami International",
+    "aircraft_type": "Airbus A321"
+  },
+  "initial_conditions": {
+    "latitude": 41.9742,
+    "longitude": -87.9073,
+    "altitude": 0,
+    "heading": 360
+  },
+  "phases": [
+    {
+      "name": "takeoff",
+      "duration": 50,
+      "target_altitude": 1400,
+      "target_airspeed": 150,
+      "heading": 160,
+      "pitch": 13,
+      "engine_rpm": 95,
+      "fuel_flow": 8000
+    },
+    {
+      "name": "climb",
+      "duration": 900,
+      "target_altitude": 36000,
+      "initial_airspeed": 150,
+      "final_airspeed": 470,
+      "heading": 158,
+      "pitch": 6,
+      "roll": -2,
+      "engine_rpm": 86,
+      "fuel_flow": 6400
+    },
+    {
+      "name": "cruise_calm",
+      "duration": 1800,
+      "target_altitude": 36000,
+      "airspeed": 470,
+      "heading": 158,
+      "pitch": 1,
+      "turbulence": {
+        "enabled": true,
+        "altitude_variation": 25,
+        "frequency": 0.05
+      },
+      "engine_rpm": 77,
+      "fuel_flow": 4900
+    },
+    {
+      "name": "severe_turbulence",
+      "duration": 420,
+      "target_altitude": 36000,
+      "airspeed": 510,
+      "heading": 158,
+      "pitch": 3,
+      "turbulence": {
+        "enabled": true,
+        "altitude_variation": 250,
+        "frequency": 0.3
+      },
+      "engine_rpm": 77,
+      "fuel_flow": 4900
+    },
+    {
+      "name": "cruise_recovery",
+      "duration": 2400,
+      "target_altitude": 36000,
+      "airspeed": 470,
+      "heading": 158,
+      "pitch": 1,
+      "turbulence": {
+        "enabled": true,
+        "altitude_variation": 40,
+        "frequency": 0.08
+      },
+      "engine_rpm": 77,
+      "fuel_flow": 4900
+    },
+    {
+      "name": "descent",
+      "duration": 1200,
+      "target_altitude": 2000,
+      "initial_airspeed": 470,
+      "final_airspeed": 230,
+      "heading": 158,
+      "pitch": -2,
+      "engine_rpm_range": [60, 40],
+      "fuel_flow_range": [3200, 2000]
+    },
+    {
+      "name": "landing",
+      "duration": 120,
+      "target_altitude": 0,
+      "initial_airspeed": 230,
+      "final_airspeed": 130,
+      "heading": 158,
+      "pitch": 2.5,
+      "engine_rpm": 30,
+      "fuel_flow": 1600
+    }
+  ]
+}

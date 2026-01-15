@@ -1,0 +1,75 @@
+{
+  "flight_info": {
+    "name": "JFK to LAX Transcontinental",
+    "departure": "John F. Kennedy International Airport",
+    "arrival": "Los Angeles International Airport",
+    "aircraft_type": "Boeing 757-200"
+  },
+  "initial_conditions": {
+    "latitude": 40.6413,
+    "longitude": -73.7781,
+    "altitude": 0,
+    "heading": 360
+  },
+  "phases": [
+    {
+      "name": "takeoff",
+      "duration": 55,
+      "target_altitude": 1800,
+      "target_airspeed": 165,
+      "heading": 270,
+      "pitch": 14,
+      "engine_rpm": 97,
+      "fuel_flow": 9200
+    },
+    {
+      "name": "climb",
+      "duration": 1200,
+      "target_altitude": 38000,
+      "initial_airspeed": 165,
+      "final_airspeed": 480,
+      "heading": 265,
+      "pitch": 6,
+      "roll": -2,
+      "engine_rpm": 88,
+      "fuel_flow": 6800
+    },
+    {
+      "name": "cruise",
+      "duration": 14400,
+      "target_altitude": 38000,
+      "airspeed": 480,
+      "heading": 265,
+      "pitch": 1.5,
+      "turbulence": {
+        "enabled": true,
+        "altitude_variation": 60,
+        "frequency": 0.05
+      },
+      "engine_rpm": 78,
+      "fuel_flow": 5200
+    },
+    {
+      "name": "descent",
+      "duration": 1500,
+      "target_altitude": 2000,
+      "initial_airspeed": 480,
+      "final_airspeed": 240,
+      "heading": 265,
+      "pitch": -2.5,
+      "engine_rpm_range": [62, 42],
+      "fuel_flow_range": [3500, 2200]
+    },
+    {
+      "name": "landing",
+      "duration": 150,
+      "target_altitude": 0,
+      "initial_airspeed": 240,
+      "final_airspeed": 135,
+      "heading": 265,
+      "pitch": 3,
+      "engine_rpm": 32,
+      "fuel_flow": 1800
+    }
+  ]
+}

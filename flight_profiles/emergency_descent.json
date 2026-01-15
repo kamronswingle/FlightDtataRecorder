@@ -1,0 +1,87 @@
+{
+  "flight_info": {
+    "name": "Emergency Descent Scenario",
+    "departure": "Denver International",
+    "arrival": "Emergency Landing - Denver",
+    "aircraft_type": "Boeing 737-800"
+  },
+  "initial_conditions": {
+    "latitude": 39.8561,
+    "longitude": -104.6737,
+    "altitude": 0,
+    "heading": 360
+  },
+  "phases": [
+    {
+      "name": "takeoff",
+      "duration": 50,
+      "target_altitude": 1500,
+      "target_airspeed": 155,
+      "heading": 180,
+      "pitch": 13,
+      "engine_rpm": 96,
+      "fuel_flow": 8500
+    },
+    {
+      "name": "climb",
+      "duration": 800,
+      "target_altitude": 35000,
+      "initial_airspeed": 155,
+      "final_airspeed": 460,
+      "heading": 175,
+      "pitch": 7,
+      "roll": -1.5,
+      "engine_rpm": 86,
+      "fuel_flow": 6200
+    },
+    {
+      "name": "cruise",
+      "duration": 600,
+      "target_altitude": 35000,
+      "airspeed": 460,
+      "heading": 175,
+      "pitch": 2,
+      "turbulence": {
+        "enabled": false,
+        "altitude_variation": 0,
+        "frequency": 0
+      },
+      "engine_rpm": 76,
+      "fuel_flow": 4800
+    },
+    {
+      "name": "emergency_descent",
+      "duration": 420,
+      "target_altitude": 10000,
+      "initial_airspeed": 460,
+      "final_airspeed": 280,
+      "heading": 180,
+      "pitch": -8,
+      "roll": 0,
+      "engine_rpm_range": [45, 25],
+      "fuel_flow_range": [2500, 1200]
+    },
+    {
+      "name": "approach",
+      "duration": 240,
+      "target_altitude": 1000,
+      "initial_airspeed": 280,
+      "final_airspeed": 190,
+      "heading": 180,
+      "pitch": -4,
+      "engine_rpm_range": [28, 22],
+      "fuel_flow_range": [1500, 1000]
+    },
+    {
+      "name": "hard_landing",
+      "duration": 60,
+      "target_altitude": 0,
+      "initial_airspeed": 190,
+      "final_airspeed": 120,
+      "heading": 180,
+      "pitch": -1,
+      "engine_rpm": 20,
+      "fuel_flow": 800
+    }
+  ]
+}

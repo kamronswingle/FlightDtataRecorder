@@ -1,0 +1,75 @@
+{
+  "flight_info": {
+    "name": "Short Regional Flight",
+    "departure": "San Diego International",
+    "arrival": "Phoenix Sky Harbor",
+    "aircraft_type": "Airbus A320"
+  },
+  "initial_conditions": {
+    "latitude": 32.7338,
+    "longitude": -117.1933,
+    "altitude": 0,
+    "heading": 360
+  },
+  "phases": [
+    {
+      "name": "takeoff",
+      "duration": 45,
+      "target_altitude": 1200,
+      "target_airspeed": 140,
+      "heading": 90,
+      "pitch": 12,
+      "engine_rpm": 95,
+      "fuel_flow": 7800
+    },
+    {
+      "name": "climb",
+      "duration": 420,
+      "target_altitude": 24000,
+      "initial_airspeed": 140,
+      "final_airspeed": 380,
+      "heading": 85,
+      "pitch": 7,
+      "roll": -1,
+      "engine_rpm": 82,
+      "fuel_flow": 5500
+    },
+    {
+      "name": "cruise",
+      "duration": 900,
+      "target_altitude": 24000,
+      "airspeed": 380,
+      "heading": 85,
+      "pitch": 1,
+      "turbulence": {
+        "enabled": true,
+        "altitude_variation": 30,
+        "frequency": 0.08
+      },
+      "engine_rpm": 72,
+      "fuel_flow": 4200
+    },
+    {
+      "name": "descent",
+      "duration": 360,
+      "target_altitude": 1500,
+      "initial_airspeed": 380,
+      "final_airspeed": 220,
+      "heading": 85,
+      "pitch": -2,
+      "engine_rpm_range": [55, 38],
+      "fuel_flow_range": [2800, 1800]
+    },
+    {
+      "name": "landing",
+      "duration": 90,
+      "target_altitude": 0,
+      "initial_airspeed": 220,
+      "final_airspeed": 130,
+      "heading": 85,
+      "pitch": 2,
+      "engine_rpm": 28,
+      "fuel_flow": 1500
+    }
+  ]
+}

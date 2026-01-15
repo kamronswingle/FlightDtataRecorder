@@ -1,0 +1,75 @@
+{
+  "flight_info": {
+    "name": "LAX to SFO",
+    "departure": "Los Angeles International Airport",
+    "arrival": "San Francisco International Airport",
+    "aircraft_type": "Boeing 737-800"
+  },
+  "initial_conditions": {
+    "latitude": 33.9425,
+    "longitude": -118.4081,
+    "altitude": 0,
+    "heading": 360
+  },
+  "phases": [
+    {
+      "name": "takeoff",
+      "duration": 60,
+      "target_altitude": 1500,
+      "target_airspeed": 150,
+      "heading": 360,
+      "pitch": 10,
+      "engine_rpm": 95,
+      "fuel_flow": 8000
+    },
+    {
+      "name": "climb",
+      "duration": 600,
+      "target_altitude": 32000,
+      "initial_airspeed": 150,
+      "final_airspeed": 450,
+      "heading": 320,
+      "pitch": 8,
+      "roll": -2,
+      "engine_rpm": 85,
+      "fuel_flow": 6000
+    },
+    {
+      "name": "cruise",
+      "duration": 2400,
+      "target_altitude": 32000,
+      "airspeed": 450,
+      "heading": 320,
+      "pitch": 2,
+      "turbulence": {
+        "enabled": true,
+        "altitude_variation": 50,
+        "frequency": 0.1
+      },
+      "engine_rpm": 75,
+      "fuel_flow": 4500
+    },
+    {
+      "name": "descent",
+      "duration": 900,
+      "target_altitude": 2000,
+      "initial_airspeed": 450,
+      "final_airspeed": 250,
+      "heading": 320,
+      "pitch": -3,
+      "engine_rpm_range": [60, 40],
+      "fuel_flow_range": [3000, 2000]
+    },
+    {
+      "name": "landing",
+      "duration": 120,
+      "target_altitude": 0,
+      "initial_airspeed": 250,
+      "final_airspeed": 140,
+      "heading": 320,
+      "pitch": 3,
+      "engine_rpm": 30,
+      "fuel_flow": 2000
+    }
+  ]
+}

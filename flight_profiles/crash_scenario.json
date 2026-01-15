@@ -1,0 +1,86 @@
+{
+  "flight_info": {
+    "name": "CFIT Crash Scenario (Training Data)",
+    "departure": "Mountain Regional Airport",
+    "arrival": "CRASH - Controlled Flight Into Terrain",
+    "aircraft_type": "Bombardier CRJ-700"
+  },
+  "initial_conditions": {
+    "latitude": 35.0489,
+    "longitude": -106.6173,
+    "altitude": 0,
+    "heading": 360
+  },
+  "phases": [
+    {
+      "name": "takeoff",
+      "duration": 45,
+      "target_altitude": 1200,
+      "target_airspeed": 145,
+      "heading": 90,
+      "pitch": 12,
+      "engine_rpm": 94,
+      "fuel_flow": 7500
+    },
+    {
+      "name": "climb",
+      "duration": 600,
+      "target_altitude": 28000,
+      "initial_airspeed": 145,
+      "final_airspeed": 420,
+      "heading": 88,
+      "pitch": 8,
+      "roll": -1,
+      "engine_rpm": 84,
+      "fuel_flow": 5800
+    },
+    {
+      "name": "cruise",
+      "duration": 900,
+      "target_altitude": 28000,
+      "airspeed": 420,
+      "heading": 88,
+      "pitch": 1,
+      "turbulence": {
+        "enabled": true,
+        "altitude_variation": 40,
+        "frequency": 0.1
+      },
+      "engine_rpm": 74,
+      "fuel_flow": 4400
+    },
+    {
+      "name": "incorrect_descent",
+      "duration": 600,
+      "target_altitude": 5000,
+      "initial_airspeed": 420,
+      "final_airspeed": 350,
+      "heading": 88,
+      "pitch": -6,
+      "engine_rpm_range": [58, 45],
+      "fuel_flow_range": [3000, 2200]
+    },
+    {
+      "name": "terrain_approach",
+      "duration": 120,
+      "target_altitude": 1500,
+      "initial_airspeed": 350,
+      "final_airspeed": 340,
+      "heading": 88,
+      "pitch": -4,
+      "engine_rpm_range": [45, 42],
+      "fuel_flow_range": [2200, 2100]
+    },
+    {
+      "name": "impact",
+      "duration": 15,
+      "target_altitude": 0,
+      "initial_airspeed": 340,
+      "final_airspeed": 0,
+      "heading": 88,
+      "pitch": -25,
+      "engine_rpm_range": [42, 0],
+      "fuel_flow_range": [2100, 0]
+    }
+  ]
+}
